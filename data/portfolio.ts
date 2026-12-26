@@ -30,18 +30,28 @@ type Project = {
 };
 
 export const projects: Project[] = [
-  // {
-  //   title: "[Project One]",
-  //   summary: "[The problem it solves and your part in it.]",
-  //   tags: ["Next.js", "TypeScript"],
-  //   live: "https://example.com",
-  //   code: "https://github.com/your-username/project-one",
-  // },
-  // {
-  //   title: "[Project Two]",
-  //   summary: "[One measurable result, if you have one.]",
-  //   tags: ["Node.js", "PostgreSQL"],
-  // },
+  {
+    title: "AI Customer Support",
+    summary:
+      "A learning project built to explore AI integration and develop Python programming skills. It uses Pydantic AI and Anthropic to create an intelligent customer support assistant that understands user inquiries and generates relevant, context-aware responses. It also provides hands-on experience with AI agents, API integration, and database management.",
+    tags: [
+      "Python",
+      "FastAPI",
+      "Pydantic AI (Anthropic)",
+      "PostgreSQL / Supabase",
+      "Google API integration(Gmail)",
+    ],
+    live: "",
+    code: "https://github.com/anielrussel/ai-customer-support",
+  },
+  {
+    title: "Toggl PDF to Excel",
+    summary:
+      "Next.js application that converts Toggl Track Detailed Report PDFs into organized Excel timesheets (.xlsx). It automatically extracts, groups, and summarizes daily task entries, making time tracking reports easier to review and manage. Includes PDF upload, data preview, Excel generation, and total-hours validation.",
+    tags: ["Next.js", "TypeScript", "ExcelJS", "PDF parsing(unpdf)"],
+    live: "https://toggl-to-excel-lyart.vercel.app/",
+    code: "https://github.com/anielrussel/toggl-to-excel",
+  },
 ];
 
 // Replace these examples with the tools you actually use.
@@ -71,6 +81,7 @@ export const stack = [
       "Entity Framework",
       "PHP",
       "Laravel",
+      "Python",
       "SQL Server",
       "MySQL",
       "PostgreSQL",
