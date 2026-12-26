@@ -2,10 +2,8 @@ import Footer from "@/components/Footer";
 import Certifications from "../components/Certifications";
 import Contact from "../components/Contact";
 import Experience from "../components/Experience";
-import Hero from "../components/Hero";
 import Nav from "../components/Nav";
 import Projects from "../components/Projects";
-import Section from "../components/Section";
 import Stack from "../components/Stack";
 import {
   certifications,
@@ -15,13 +13,16 @@ import {
   stack,
 } from "../data/portfolio";
 import { Suspense } from "react";
+import DoomsdayBackground from "@/components/DoomsdayBackground";
+import Hero from "@/components/Hero";
+import Section from "@/components/Section";
 
 export default function Home() {
   const sections = [
     {
       id: "projects",
       title: "projects",
-      show: projects.length > 0,
+      show: true,
       body: <Projects />,
     },
     { id: "stack", title: "stack", show: stack.length > 0, body: <Stack /> },
@@ -48,7 +49,8 @@ export default function Home() {
   const items = sections.map((s) => ({ label: s.title, href: `#${s.id}` }));
 
   return (
-    <>
+    <div className="relative isolate">
+      <DoomsdayBackground />
       <Nav name={profile.name} items={items} />
       <main className="mx-auto max-w-180 px-5">
         <Hero />
@@ -61,6 +63,6 @@ export default function Home() {
       <Suspense>
         <Footer name={profile.name} />
       </Suspense>
-    </>
+    </div>
   );
 }

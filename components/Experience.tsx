@@ -11,7 +11,7 @@ export default function Experience() {
             <h3 className="font-semibold">
               {e.role} · {e.company}
             </h3>
-            <p className="text-muted">
+            <div className="text-muted">
               {Array.isArray(e.detail) ? (
                 <>
                   {e.detail.map((d, index) => (
@@ -23,7 +23,7 @@ export default function Experience() {
               ) : (
                 <p>{e.detail}</p>
               )}
-            </p>
+            </div>
           </div>
         </li>
       ))}

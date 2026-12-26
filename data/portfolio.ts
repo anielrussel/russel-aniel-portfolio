@@ -3,7 +3,7 @@ export const profile = {
   role: "Software Developer",
   location: "Quezon City, Philippines",
   bio: "I build scalable web applications, develop reliable APIs, and create intuitive user interfaces. Passionate about solving problems through technology and continuously improving my craft.",
-  photo: "/portrait-dots.png",
+  photo: "/profile.png",
   email: "anielrussel13@gmail.com",
   resume: "/cv.pdf", // e.g. "/resume.pdf"
 };
@@ -30,18 +30,18 @@ type Project = {
 };
 
 export const projects: Project[] = [
-  {
-    title: "[Project One]",
-    summary: "[The problem it solves and your part in it.]",
-    tags: ["Next.js", "TypeScript"],
-    live: "https://example.com",
-    code: "https://github.com/your-username/project-one",
-  },
-  {
-    title: "[Project Two]",
-    summary: "[One measurable result, if you have one.]",
-    tags: ["Node.js", "PostgreSQL"],
-  },
+  // {
+  //   title: "[Project One]",
+  //   summary: "[The problem it solves and your part in it.]",
+  //   tags: ["Next.js", "TypeScript"],
+  //   live: "https://example.com",
+  //   code: "https://github.com/your-username/project-one",
+  // },
+  // {
+  //   title: "[Project Two]",
+  //   summary: "[One measurable result, if you have one.]",
+  //   tags: ["Node.js", "PostgreSQL"],
+  // },
 ];
 
 // Replace these examples with the tools you actually use.

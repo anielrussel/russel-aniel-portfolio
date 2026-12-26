@@ -1,5 +1,5 @@
 import CommandMenu from "./CommandMenu";
-import ThemeToggle from "./ThemeToggle";
+// import ThemeToggle from "./ThemeToggle";
 
 type Item = { label: string; href: string };
 
@@ -18,7 +18,7 @@ export default function Nav({ name, items }: { name: string; items: Item[] }) {
       </nav>
       <div className="flex gap-2">
         <CommandMenu items={items} />
-        <ThemeToggle />
+        {/* <ThemeToggle /> */}
       </div>
     </header>
   );
