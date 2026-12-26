@@ -5,7 +5,7 @@ export const profile = {
   bio: "I build scalable web applications, develop reliable APIs, and create intuitive user interfaces. Passionate about solving problems through technology and continuously improving my craft.",
   photo: "/profile.png",
   email: "anielrussel13@gmail.com",
-  resume: "/cv.pdf", // e.g. "/resume.pdf"
+  resume: "/cv.pdf",
 };
 
 export const socials = [
